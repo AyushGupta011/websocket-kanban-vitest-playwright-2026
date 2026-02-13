@@ -1,12 +1,15 @@
 import React from "react";
+import { DndProvider } from "react-dnd";
+import { HTML5Backend } from "react-dnd-html5-backend";
 import KanbanBoard from "./components/KanbanBoard";
 
 function App() {
   return (
-    <div className="App">
-      <h1>Real-time Kanban Board</h1>
-      <KanbanBoard />
-    </div>
+    <DndProvider backend={HTML5Backend}>
+      <div className="App">
+        <KanbanBoard />
+      </div>
+    </DndProvider>
   );
 }
 
