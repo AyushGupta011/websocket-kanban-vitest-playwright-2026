@@ -43,7 +43,7 @@ test.describe("Real-time Synchronization", () => {
 
         await expect(page1.getByText(taskTitle)).toBeVisible();
 
-        // Cleanup
+
         await context1.close();
         await context2.close();
     });
